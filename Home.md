@@ -7,3 +7,5 @@ User - test@test.tt
 Admin - admin@test.tt  
 
 [Feature list](Feature list)
+
+[Menu Static](Menu)
