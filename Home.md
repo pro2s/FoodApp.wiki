@@ -8,4 +8,4 @@ Admin - admin@test.tt
 
 [Feature list](Feature list)
 
-[Menu History](MenuHistory)
+[Menu History](Menu History)
