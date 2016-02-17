@@ -6,6 +6,6 @@ Logins:
 User - test@test.tt  
 Admin - admin@test.tt  
 
-[Feature list](Feature list)
+[Feature List](Feature list)
 
 [Menu History](Menu History)
