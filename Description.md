@@ -2,8 +2,8 @@
 github - https://github.com/pro2s/FoodApp   
 branch - master   
 Решение состоит из двух проектов:  
-* API сервер  
-* Web UI   
+* Food.Api - API сервер  
+* Food.Web - Web UI   
   
 # Настройка
 ## Авторизация  
